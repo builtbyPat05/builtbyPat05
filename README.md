@@ -1,33 +1,18 @@
-# Hi, I'm Patrick Taylor
+# Patrick Taylor
 
+I build tools for questions I run into as a creator. When I post the same video twice, does the version with more views also get more people to respond?
 
-I'm a computer science student at Indiana University Bloomington, graduating in
-May 2027 with an Artificial Intelligence cognate. I build around problems I
-understand through my work as a creator and team leader.
+**[Try the video comparison](https://creator-dashboard-roan.vercel.app/demo)** · [Portfolio](https://builtbypat05.github.io/) · [LinkedIn](https://www.linkedin.com/in/patricktaylor-connect/)
 
+I study computer science at Indiana University Bloomington with an AI cognate and graduate in May 2027. I lead IU’s National Society of Black Engineers chapter, co-founded RAISED and create videos as PatsMemoir. I’m looking for early-career roles in solutions engineering, technology consulting and product development.
 
 ## Selected work
 
-- **MedlinePlus Health Bot** is a Python/Streamlit retrieval augmented chatbot over 1,013 MedlinePlus summaries, with ChromaDB vector search and optional model reflection. The repository includes 420 saved responses across seven evaluation settings, with model assisted scoring limitations documented. [Project](https://github.com/builtbyPat05/medlineplus-health-bot)
+| Project | What I worked on | Evidence |
+|---|---|---|
+| [PatsMemoir Creator Analytics](https://github.com/builtbyPat05/patsmemoir-creator-analytics) | Defined the creator workflow, configured YouTube and TikTok integrations and deployed the dashboard with AI coding assistance. | [Compare two posts](https://creator-dashboard-roan.vercel.app/demo) or inspect the [13 tests](https://github.com/builtbyPat05/patsmemoir-creator-analytics/blob/main/tests/analytics.test.cjs). |
+| [Powering AI Data Centers](https://github.com/builtbyPat05/powering-ai-data-centers) | Led a five-person team and implemented a Steiner-tree approximation for an Indiana grid model. | Reproduce a $4.11M modeled difference between connecting 71 required sites and all 161 locations. |
+| [MedlinePlus Health Bot](https://github.com/builtbyPat05/medlineplus-health-bot) | Built a source-linked chatbot and compared seven settings on 20 questions. | Search 1,013 summaries locally and inspect why the original model-graded evaluation warrants further study. |
+| [Robotic Table Tennis](https://github.com/builtbyPat05/robotic-table-tennis) | Built the Webots environment and validated camera coverage and physics for a team project. | Replay six serves and check visibility across 234 frames. |
 
-
-- **PatsMemoir Creator Analytics** brings my YouTube and TikTok analytics into a
-  Next.js and TypeScript dashboard. I defined the workflow, directed implementation,
-  configured the integrations, and deployed the product with AI coding assistance.
-  The source includes nine fixture tests and explicit handling of
-  incomplete reporting periods. [Project](https://github.com/builtbyPat05/patsmemoir-creator-analytics)
-- **Student Performance Prediction** compares regression models using a reserved
-  test set and training-only preprocessing. The revised UCI mathematics study
-  measured 4.15 test RMSE against a 4.55 mean baseline on a 0–20 grade scale.
-  [Project](https://github.com/builtbyPat05/student-productivity-prediction)
-
-
-I also lead the Indiana University NSBE chapter and run PatsMemoir, where creating
-content gives me a firsthand view of audience needs and product questions.
-
-
-I'm exploring new-grad roles in AI-focused engineering, product, and solutions engineering.
-
-
-[Résumé (PDF)](https://builtbypat05.github.io/Patrick-Taylor-Resume.pdf) · [Portfolio](https://builtbypat05.github.io/) · [LinkedIn](https://linkedin.com/in/patricktaylor-connect)
-
+I also keep a [grade prediction study](https://github.com/builtbyPat05/student-productivity-prediction) with a reserved test set and a training-mean baseline.
